@@ -1,1 +1,1 @@
-Welcome to the robot_dev wiki!
+So you want to build a robot?  Cool!  This repo is just for you.  Here we'll go through the normal steps of robot development, give a lot of good resources/information, just try to make the process as quick as possible.
